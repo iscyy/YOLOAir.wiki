@@ -1,9 +1,15 @@
 ### 改进教程演示系列
 YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7、YOLOv4、YOLOv3、YOLOX、YOLOR...)
 
-<div align='center'>
-    <img src='https://img-blog.csdnimg.cn/88f8adee63e54ae1906b5bac1699b2bd.jpeg#pic_center'  width="600"  alt='ingishvcn'>
-</div>
+- [手把手调参最新 YOLOv7 模型 推理部分 - 最新版本（一）](https://blog.csdn.net/qq_38668236/article/details/126563528)
+
+- [手把手调参最新 YOLOv7 模型 训练部分 - 最新版本（二）](https://blog.csdn.net/qq_38668236/article/details/126566495)
+
+- [改进YOLOv5, YOLOv7系列：1.YOLO超全注意力机制汇总 | S2A, SE,SimAM, SKA,ShA, SOCA, CA, CBAM, CrissCrossA, NAM, GAM等](https://blog.csdn.net/qq_38668236/article/details/126086716)
+
+- [改进YOLOv7系列：22.最新HorNet结合YOLOv7应用](https://blog.csdn.net/qq_38668236/article/details/126626414)
+
+- [改进YOLO系列：4.YOLOv5_最新MobileOne结构换Backbone修改，超轻量型架构，移动端仅需1ms推理！苹果最新移动端高效主干网络](https://blog.csdn.net/qq_38668236/article/details/126157859)
 
 - [改进YOLO系列：10.最新HorNet结合YOLO应用首发！ | ECCV2022出品，多种搭配，即插即用 | Backbone主干、递归门控卷积的高效高阶空间交互](https://blog.csdn.net/qq_38668236/article/details/126410711)
 
@@ -46,3 +52,6 @@ YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7
 - [改进YOLO系列：20.添加GAMAttention注意力机制](https://blog.csdn.net/qq_38668236/article/details/126504421)
 
 之后继续更新🔥🔥🔥
+<div align='center'>
+    <img src='https://img-blog.csdnimg.cn/88f8adee63e54ae1906b5bac1699b2bd.jpeg#pic_center'  width="600"  alt='ingishvcn'>
+</div>
