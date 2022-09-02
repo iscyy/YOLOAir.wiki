@@ -1,5 +1,10 @@
 YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7、YOLOv4、YOLOv3、YOLOX、YOLOR...)
 
+## 推荐🌟
+ - [芒果汁没有芒果🔥](https://blog.csdn.net/qq_38668236?type=blog)
+ - [迪菲赫尔曼🔥](https://blog.csdn.net/weixin_43694096?type=blog)
+
+#### 芒果汁没有芒果
 - [手把手调参最新 YOLOv7 模型 推理部分 - 最新版本（一）](https://blog.csdn.net/qq_38668236/article/details/126563528)
 
 - [手把手调参最新 YOLOv7 模型 训练部分 - 最新版本（二）](https://blog.csdn.net/qq_38668236/article/details/126566495)
@@ -51,6 +56,32 @@ YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7
 - [改进YOLO系列：20.添加GAMAttention注意力机制](https://blog.csdn.net/qq_38668236/article/details/126504421)
 
 之后继续更新🔥🔥🔥
+
+#### @迪菲赫尔曼
+
+1.[手把手带你调参Yolo v5 (v6.1)（一）](https://blog.csdn.net/weixin_43694096/article/details/124378167)🌟强烈推荐
+
+2.[手把手带你调参Yolo v5 (v6.1)（二）](https://blog.csdn.net/weixin_43694096/article/details/124411509?spm=1001.2014.3001.5502)🚀
+
+3.[如何快速使用自己的数据集训练Yolov5模型](https://blog.csdn.net/weixin_43694096/article/details/124457787)
+
+4.[手把手带你Yolov5 (v6.1)添加注意力机制(一)（并附上30多种顶会Attention原理图）](https://blog.csdn.net/weixin_43694096/article/details/124443059?spm=1001.2014.3001.5502)🌟
+
+5.[手把手带你Yolov5 (v6.1)添加注意力机制(二)（在C3模块中加入注意力机制）](https://blog.csdn.net/weixin_43694096/article/details/124695537)
+
+6.[Yolov5如何更换激活函数？](https://blog.csdn.net/weixin_43694096/article/details/124413941?spm=1001.2014.3001.5502)
+
+7.[Yolov5 (v6.1)数据增强方式解析](https://blog.csdn.net/weixin_43694096/article/details/124741952?spm=1001.2014.3001.5502)
+
+8.[Yolov5更换上采样方式( 最近邻 / 双线性 / 双立方 / 三线性 / 转置卷积)](https://blog.csdn.net/weixin_43694096/article/details/125416120)🍀
+
+9.[Yolov5如何更换EIOU / alpha IOU / SIoU？](https://blog.csdn.net/weixin_43694096/article/details/124902685)🍀
+
+10.[Yolov5更换主干网络之《旷视轻量化卷积神经网络ShuffleNetv2》](https://blog.csdn.net/weixin_43694096/article/details/126109839?spm=1001.2014.3001.5501)
+
+11.[YOLOv5应用轻量级通用上采样算子CARAFE](https://blog.csdn.net/weixin_43694096/article/details/126148795)
+
+15.更多模块详细解释持续更新中。。。
 <div align='center'>
     <img src='https://img-blog.csdnimg.cn/88f8adee63e54ae1906b5bac1699b2bd.jpeg#pic_center'  width="600"  alt='ingishvcn'>
 </div>
