@@ -1,4 +1,3 @@
-### 改进教程演示系列
 YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7、YOLOv4、YOLOv3、YOLOX、YOLOR...)
 
 - [手把手调参最新 YOLOv7 模型 推理部分 - 最新版本（一）](https://blog.csdn.net/qq_38668236/article/details/126563528)
