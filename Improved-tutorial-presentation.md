@@ -58,7 +58,7 @@ YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7
 
 之后继续更新🔥🔥🔥
 
-#### @迪菲赫尔曼
+#### 迪菲赫尔曼
 
 1.[手把手带你调参Yolo v5 (v6.1)（一）](https://blog.csdn.net/weixin_43694096/article/details/124378167)🌟强烈推荐
 
@@ -84,7 +84,7 @@ YOLO网络模型具体改进方式教程及原理参考(适用于YOLOv5、YOLOv7
 
 12.[手把手带你调参Yolo v5 (v6.1)（三）](https://yolov5.blog.csdn.net/article/details/126630836)
 
-12.[用于低分辨率图像和小物体的新 CNN 模块SPD-Conv](https://yolov5.blog.csdn.net/article/details/126398068)
+13.[用于低分辨率图像和小物体的新 CNN 模块SPD-Conv](https://yolov5.blog.csdn.net/article/details/126398068)
 
 <div align='center'>
     <img src='https://img-blog.csdnimg.cn/88f8adee63e54ae1906b5bac1699b2bd.jpeg#pic_center'  width="600"  alt='ingishvcn'>
