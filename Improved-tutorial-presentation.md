@@ -67,8 +67,6 @@ Transformer 之 `MobieViT 完整系列三个大版本` 改进
 
 - [改进YOLOv5, YOLOv7系列：1.YOLO超全注意力机制汇总 | S2A, SE,SimAM, SKA,ShA, SOCA, CA, CBAM, CrissCrossA, NAM, GAM等](https://blog.csdn.net/qq_38668236/article/details/126086716)🌟(注意力机制汇总)
 
-- [专栏：计算机视觉基础知识蓝皮书](https://yolov5.blog.csdn.net/article/details/127281760)
-
 ## 其他改进点博客教程
 
 - [改进YOLOv5系列：29.YOLOv5 结合 极简又强大的RepVGG 重参数化模型结构](https://blog.csdn.net/qq_38668236/article/details/126735476)🌟
