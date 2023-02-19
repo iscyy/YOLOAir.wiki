@@ -1,6 +1,4 @@
 # YOLO网络模型具体改进方式教程及原理参考
-- [手把手调参最新 YOLOv7 模型 推理部分（一）](https://blog.csdn.net/qq_38668236/article/details/126563528)🌟
-- [手把手调参最新 YOLOv7 模型 训练部分（二）](https://blog.csdn.net/qq_38668236/article/details/126566495)🌟
 
 ## 最新创新点改进 （推荐🌟🌟🌟🌟🌟🌟🌟）YOLOAir项目中没有集成的，仅在下列博客中
 
