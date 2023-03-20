@@ -2,10 +2,13 @@
 
 ## 最新创新点改进 （推荐🌟🌟🌟🌟🌟🌟🌟）YOLOAir项目中没有集成的，仅在下列博客中
 
-- 💡🎈☁️：[CSDN原创手把手改进YOLO系列进阶目录 | 《芒果改进YOLO进阶指南》改进涨点推荐！](https://blog.csdn.net/qq_38668236/article/details/127107736)
+- 💡🎈☁️：[CSDN原创YOLO进阶目录 | 《芒果改进YOLO进阶指南》推荐！](https://blog.csdn.net/qq_38668236/category_12078347.html)🌟🌟🌟🌟🌟
 <a href="https://blog.csdn.net/qq_38668236/category_12078347.html"><img src="https://img-blog.csdnimg.cn/bed9141c297b41e6b2e27edd1a72adc8.png#pic_center" alt="封面"></a>
 
-- 💡🎈☁️：[CSDN独家全网首发改进YOLO专栏 | 《目标检测YOLO改进指南》推荐！](https://blog.csdn.net/qq_38668236/article/details/127107802)
+- 💡🎈☁️：[CSDN原创手把手改进YOLO系列进阶目录 | 《芒果改进YOLO进阶指南》改进涨点推荐！](https://blog.csdn.net/qq_38668236/article/details/127107736)🌟🌟🌟🌟🌟
+<a href="https://blog.csdn.net/qq_38668236/category_12078347.html"><img src="https://img-blog.csdnimg.cn/bed9141c297b41e6b2e27edd1a72adc8.png#pic_center" alt="封面"></a>
+
+- 💡🎈☁️：[CSDN独家全网首发改进YOLO专栏 | 《目标检测YOLO改进指南》推荐！](https://blog.csdn.net/qq_38668236/article/details/127107802)🌟🌟🌟🌟🌟
 <a href="https://blog.csdn.net/qq_38668236/category_12042244.html"><img src="https://img-blog.csdnimg.cn/b96292f4ad404b3d89355b705dc4e86e.png#pic_center" alt="封面"></a>
 
 -------
