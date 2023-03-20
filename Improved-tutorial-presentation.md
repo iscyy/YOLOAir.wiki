@@ -2,8 +2,8 @@
 
 ## 最新创新点改进 （推荐🌟🌟🌟🌟🌟🌟🌟）YOLOAir项目中没有集成的，仅在下列博客中
 
-- 💡🎈☁️：[CSDN原创YOLO进阶目录 | 《芒果改进YOLO进阶指南》推荐！](https://blog.csdn.net/qq_38668236/category_12078347.html)🌟🌟🌟🌟🌟
-<a href="https://blog.csdn.net/qq_38668236/category_12078347.html"><img src="https://img-blog.csdnimg.cn/bed9141c297b41e6b2e27edd1a72adc8.png#pic_center" alt="封面"></a>
+- 💡🎈☁️：[CSDN原创《芒果改进YOLO高阶指南》推荐！](https://blog.csdn.net/qq_38668236/category_12232483.html)🌟🌟🌟🌟🌟
+<a href="https://blog.csdn.net/qq_38668236/category_12232483.html"><img src="https://img-blog.csdnimg.cn/52261fb50cec4a6c9755c04de031c28e.png#pic_center" alt="封面"></a>
 
 - 💡🎈☁️：[CSDN原创手把手改进YOLO系列进阶目录 | 《芒果改进YOLO进阶指南》改进涨点推荐！](https://blog.csdn.net/qq_38668236/article/details/127107736)🌟🌟🌟🌟🌟
 <a href="https://blog.csdn.net/qq_38668236/category_12078347.html"><img src="https://img-blog.csdnimg.cn/bed9141c297b41e6b2e27edd1a72adc8.png#pic_center" alt="封面"></a>
