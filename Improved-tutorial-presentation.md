@@ -43,7 +43,44 @@
 - 💡🎈☁️：[CSDN原创YOLO进阶目录 | 《芒果改进YOLO进阶指南》推荐！](https://blog.csdn.net/qq_38668236/article/details/127107736)
 
 - 💡🎈☁️：[CSDN独家全网首发专栏 | 《目标检测YOLO改进指南》改进涨点推荐！](https://blog.csdn.net/qq_38668236/article/details/127107802)
--------
+
+
+- 💡🎈☁️：[YOLOv5/v7/v8改进最新主干系列BiFormer：顶会CVPR2023即插即用，小目标检测涨点必备，首发原创改进，基于动态查询感知的稀疏注意力机制、构建高效金字塔网络架构，打造高精度检测器](https://blog.csdn.net/qq_38668236/article/details/129742528)
+
+
+- 💡🎈☁️：[YOLOv7、YOLOv5改进多种检测解耦头系列｜即插即用：首发最新更新超多种高精度&轻量化解耦检测头（最新检测头改进集合），内含多种检测头/解耦头改进，高效涨点](https://blog.csdn.net/qq_38668236/article/details/129560240)
+
+
+- 💡🎈☁️：[YOLOv5/v7/v8 改进首发最新PWConv核心结构｜来自最新CVPR2023顶会，进一步轻量化！测试数据集mAP有效涨点，进一步降低参数量，追求更高的 FLOPS](https://blog.csdn.net/qq_38668236/article/details/129612393)
+
+- 💡🎈☁️：[全网独家首发｜YOLOv7改进方式提升(代码二)，使得改进难度下降，将网络配置层数从104层极致压缩到24层，更清晰更方便更快的改进YOLOv7，完全对齐官方YOLOv7网络模型数据](https://blog.csdn.net/qq_38668236/article/details/129497465)
+
+
+- 💡🎈☁️：[YOLO系列全网首发改进最新：新颖特定任务检测头TSCODE｜(适用YOLOv5/v7)创新性Max，即插即用检测头，用于目标检测的特定任务上下文解耦头机制，助力YOLOv7目标检测器高效涨点！](https://blog.csdn.net/qq_38668236/article/details/129448900)
+
+- 💡🎈☁️：[SCI期刊写作必备（二）：代码｜手把手绘制目标检测领域YOLO论文常见的性能对比折线图，一键生成YOLOv7等主流论文同款图表，包含多种不同功能风格对比图表](https://blog.csdn.net/qq_38668236/article/details/129348869)
+
+- 💡🎈☁️：[YOLOv7首发改进最新主干FasterNet系列：最新CVPR2023顶会录用Backbone，为更快的神经网络追求更高的 FLOPS，参数量计算量下降、FPS提高](https://blog.csdn.net/qq_38668236/article/details/129420305)
+
+- 💡🎈☁️：[YOLOv7改进标签分配策略AlignOTA：创新点Max，首发最新改进为全新AlignOTA标签分配策略，思路来自阿里达摩院出品的DAMOYOLO，打造高性能YOLOv7检测器](https://blog.csdn.net/qq_38668236/article/details/129430593)
+
+- 💡🎈☁️：[YOLOv5改进、YOLOv7改进｜YOLO改进超过50种注意力机制，全篇共计30万字（内附改进源代码），原创改进50种Attention注意力机制和Transformer自注意力机制](https://blog.csdn.net/qq_38668236/article/details/129137111)
+
+- 💡🎈☁️：[原创最新｜SCI写作必备（一）绘制YOLOv7论文同款性能对比图-Python：包含多种不同功能风格图表｜包括mAP、Params、FPS等对比图表（YOLOv6/YOLOv7同款）](https://blog.csdn.net/qq_38668236/article/details/129401579)
+
+- 💡🎈☁️：[YOLOv7改进之损失函数EfficiCIoU-Loss：独家首发最新｜结合EfficiCIoULoss损失函数(适用于YOLOv5)，新的增强预测帧调整并加快帧回归率，加快网络模型收敛](https://blog.csdn.net/qq_38668236/article/details/129389860)
+
+- 💡🎈☁️：[YOLOv5、YOLOv7改进之实验结果新增mAP75的值(一)：新增打印mAP75的值，便于YOLOv5系列模型对比实验获取更多精度数据，丰富实验数据](https://blog.csdn.net/qq_38668236/article/details/129336529)
+
+- 💡🎈☁️：[YOLOv5、YOLOv7改进之实验结果打印F1 Score的值(二)：新增打印F1 Score的值，便于YOLOv5系列模型对比实验获取更多精度数据，丰富实验数据](https://blog.csdn.net/qq_38668236/article/details/129336553)
+
+- 💡🎈☁️：[YOLOv5、YOLOv7改进之训练结果完善results.png、results.csv打印的数据(三)｜全网首发原创制作，新增打印mAP75和F1的值，修改原始风格，丰富实验数据](https://blog.csdn.net/qq_38668236/article/details/129336901)
+
+- 💡🎈☁️：[YOLOv7、YOLOv5改进之打印热力图可视化：适用于自定义模型，丰富实验数据](https://blog.csdn.net/qq_38668236/article/details/129406571)
+
+- 💡🎈☁️：[YOLOv7、YOLOv5改进之输出COCO指标：输出自定义数据集中small、medium、large大中小目标的mAP值，适用于自定义数据集，精度基本对齐，丰富实验数据，便于对比](https://blog.csdn.net/qq_38668236/article/details/129407525)
+
+- 💡🎈☁️：[YOLOv5改进首发最新主干FasterNet系列：最新CVPR2023录用｜顶会Backbone，为更快的神经网络追求更高的 FLOPS，超越其他轻量化模型](https://blog.csdn.net/qq_38668236/article/details/129419543)
 
 - 💡🎈☁️：[芒果改进YOLOv5系列：首发更新｜改进用于微小目标检测的Normalized Gaussian Wasserstein Distance，助力YOLOv5涨点，小目标检测的一种新的包围框相似度度量](https://blog.csdn.net/qq_38668236/article/details/129032130)
 
