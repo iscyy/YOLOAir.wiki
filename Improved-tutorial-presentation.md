@@ -1,16 +1,6 @@
 # YOLO网络模型具体改进方式教程及原理参考
 
 ## 最新创新点改进 （推荐🌟🌟🌟🌟🌟🌟🌟）YOLOAir项目中没有集成的，仅在下列博客中
-
-- 💡🎈☁️：[CSDN原创《芒果改进YOLO高阶指南》推荐！](https://blog.csdn.net/qq_38668236/category_12232483.html)🌟🌟🌟🌟🌟
-<a href="https://blog.csdn.net/qq_38668236/category_12232483.html"><img src="https://img-blog.csdnimg.cn/52261fb50cec4a6c9755c04de031c28e.png#pic_center" alt="封面"></a>
-
-- 💡🎈☁️：[CSDN原创手把手改进YOLO系列进阶目录 | 《芒果改进YOLO进阶指南》改进涨点推荐！](https://blog.csdn.net/qq_38668236/article/details/127107736)🌟🌟🌟🌟🌟
-<a href="https://blog.csdn.net/qq_38668236/category_12078347.html"><img src="https://img-blog.csdnimg.cn/bed9141c297b41e6b2e27edd1a72adc8.png#pic_center" alt="封面"></a>
-
-- 💡🎈☁️：[CSDN独家全网首发改进YOLO专栏 | 《目标检测YOLO改进指南》推荐！](https://blog.csdn.net/qq_38668236/article/details/127107802)🌟🌟🌟🌟🌟
-<a href="https://blog.csdn.net/qq_38668236/category_12042244.html"><img src="https://img-blog.csdnimg.cn/b96292f4ad404b3d89355b705dc4e86e.png#pic_center" alt="封面"></a>
-
 -------
 
 🔥 博客内 附有多种模型改进方式，均适用于`YOLOv5系列` 以及 `YOLOv7系列` 改进！！！  
