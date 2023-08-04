@@ -256,12 +256,9 @@
 | YOLOv7      | 👉[结合 Swin Transformer V2结构](https://blog.csdn.net/qq_38668236/article/details/126735304)       | 主干网络  |
 | YOLOv7      | 👉[添加CBAM注意力机制](https://blog.csdn.net/qq_38668236/article/details/126652075)       | 注意力机制  |
 | YOLOv7      | 👉[ShuffleAttention注意力机制](https://blog.csdn.net/qq_38668236/article/details/126621483)       | 注意力机制  |
-| YOLOv5      | 👉[改进](https)       | 主干网络  |
-| YOLOv5      | 👉[改进](https)       | 主干网络  |
 | YOLOv7      | 👉[RepVGG模型结构](https://blog.csdn.net/qq_38668236/article/details/126715391)       | 主干网络  |
 | YOLOv5      | 👉[简又强大的RepVGG 重参数化模型结构](https://blog.csdn.net/qq_38668236/article/details/126735476)       | 主干网络  |
 | YOLOv5      | 👉[结合 Swin Transformer V2结构](https://blog.csdn.net/qq_38668236/article/details/126735107)       | 主干网络  |
-| YOLOv5      | 👉[改进](https)       | 主干网络  |
 | YOLOv5      | 👉[添加GAMAttention注意力机制](https://blog.csdn.net/qq_38668236/article/details/126504421)       | 注意力机制  |
 | YOLOv5      | 👉[SimAM注意力机制](https://blog.csdn.net/qq_38668236/article/details/126695253)       | 注意力机制  |
 | YOLOv5      | 👉[BoTNet Transformer结构](https://blog.csdn.net/qq_38668236/article/details/126333061)       | 核心结构  |
